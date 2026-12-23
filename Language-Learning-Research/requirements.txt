@@ -1,0 +1,5 @@
+numpy>=1.24
+pandas>=2.1
+scipy>=1.11
+ipython>=8
+jupyterlab>=4
